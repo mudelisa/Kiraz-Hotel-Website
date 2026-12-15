@@ -1,50 +1,54 @@
-# Kiraz Otel
+# Otel Rezervasyon Sistemi (Otel Kiraz)
 
-ASP.NET Web Forms ve DevExpress bileşenleriyle hazırlanmış, tek sayfalık otel tanıtım sitesi.
+Bu depo, Murat Yücedağ'ın **Otel Rezervasyon Sistemi** kursundaki projenin ekran görüntülerini içerir. Projeyi Haziran 2024'te okuldaki Proje-2 dersi için Otel Kiraz adıyla uyarladım.
 
-Okuldaki ilk projem. Murat Yücedağ'ın eğitimini takip ederek yaptım; arşiv amacıyla burada duruyor.
+Projenin aslı ve kodu kursa aittir, bu yüzden kaynak kod burada yer almaz. Kurs tanıtımı: [YouTube](https://www.youtube.com/watch?v=9LJpavsw_R4)
 
-## Sayfadaki bölümler
+## Nasıl çalışıyor?
 
-- **Rezervasyon alanı:** lokasyon, kişi sayısı, giriş ve çıkış tarihi seçimi (yalnızca arayüz; oda arama işlevi henüz yok)
-- **Hakkımızda:** otel tanıtımı, misyon ve vizyon
-- **Servisler:** sunulan hizmetler
-- **Grafikler:** aylara, ülkelere ve odalara göre üç grafik (örnek verilerle)
-- **Galeri:** otel görselleri ve müşteri yorumları
-- **İletişim:** iletişim bilgileri ve form (yalnızca arayüz)
+Sistem, aynı SQL Server veritabanını kullanan iki uygulamadan oluşur:
+
+- **Web sitesi:** Misafir kayıt olur, giriş yapar ve rezervasyon oluşturur.
+- **Personel uygulaması:** Siteden gelen kayıt ve ön rezervasyonlar burada görünür. Misafir, oda, ürün ve kasa takibi de buradan yapılır.
+
+## Web sitesi
+
+### Ana sayfa
+
+![Ana sayfa](ekran/anasayfa.png)
+
+### Kayıt
+
+![Kayıt formu](ekran/kayit.png)
+
+### Misafir paneli
+
+![Profil sayfası](ekran/profil.png)
+
+### Rezervasyon
+
+![Rezervasyon formu](ekran/rezervasyon.png)
+
+## Personel uygulaması
+
+### Ana ekran
+
+![Ana ekran](ekran/personel-ana-ekran.png)
+
+### Siteden gelen ön rezervasyonlar
+
+![Ön rezervasyonlar](ekran/on-rezervasyonlar.png)
+
+### Oda doluluk grafiği
+
+![Oda doluluk grafiği](ekran/oda-doluluk.png)
+
+## Veritabanı
+
+![Veritabanı şeması](ekran/veritabani.png)
 
 ## Kullanılan teknolojiler
 
-- C#, ASP.NET Web Forms (.NET Framework 4.7.2)
-- DevExpress ASP.NET 23.2.6 (ComboBox, DateEdit, SpinEdit, WebChartControl)
-- SQL Server
-- Bootstrap 3.4.1, jQuery 3.7.1
+C#, ASP.NET MVC, Windows Forms, DevExpress, Entity Framework, SQL Server
 
-## Kurulum
-
-Gerekenler: Visual Studio 2022 (ASP.NET ve web geliştirme iş yükü), SQL Server ve DevExpress 23.2.6. DevExpress ticari bir üründür; DLL dosyaları bu depoda yer almaz.
-
-1. Depoyu klonlayın ve `KirazOtelSitem.sln` dosyasını açın.
-2. SQL Server'da veritabanını oluşturun. Orijinal veritabanı betiği depoda olmadığı için aşağıdaki tablo, sayfada kullanılan alanlara göre yazılmıştır:
-
-   ```sql
-   CREATE DATABASE OtelKiraz;
-   GO
-   USE OtelKiraz;
-   GO
-   CREATE TABLE TabloUlke (
-       UlkeId INT IDENTITY(1,1) PRIMARY KEY,
-       UlkeAd NVARCHAR(50),
-       Sehir  NVARCHAR(50)
-   );
-   INSERT INTO TabloUlke (UlkeAd, Sehir)
-   VALUES (N'Türkiye', N'İzmir'), (N'Fransa', N'Paris');
-   ```
-
-3. `KirazOtelSitem/Web.config` içindeki `Data Source` değerini kendi SQL Server adınızla değiştirin.
-4. `KirazOtel.aspx` sayfasını başlangıç sayfası yapıp projeyi çalıştırın.
-
-## Teşekkür
-
-- Eğitim: Murat Yücedağ
-- Sayfa teması: [W3Schools](https://www.w3schools.com) Bootstrap teması
+> Ekran görüntülerindeki telefon, e-posta ve şifre alanları kapatılmıştır.

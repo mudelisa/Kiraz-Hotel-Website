@@ -296,7 +296,7 @@
                 <dx:ASPxLabel ID="ASPxLabel4" runat="server" Text="Lokasyon Seçin" Font-Size="Medium" Theme="Office2003Blue" BackColor="#990066" ForeColor="White"></dx:ASPxLabel>
 
                    <dx:ASPxComboBox ID="Cmb1" runat="server" Width="285px" DropDownWidth="550px" TextFormatString="{0}" EnableCallbackMode="True" IncrementalFilteringMode="StartsWith"
-        CallbackPageSize="30" DataSourceID="SqlDataSource1" NullValueItemDisplayText="{0}">
+        CallbackPageSize="30" NullValueItemDisplayText="{0}">
         <ClientSideEvents SelectedIndexChanged="onSelectedIndexChanged" />
         <Columns>
             <dx:ListBoxColumn FieldName="UlkeId" Width="130px" />

@@ -15,6 +15,18 @@ namespace KirazOtelSitem
      
         protected void Page_Load(object sender, EventArgs e)
         {
+            // Lokasyon listesi (örnek veri, SQL Server gerektirmez)
+            DataTable ulkeler = new DataTable();
+            ulkeler.Columns.Add("UlkeId", typeof(int));
+            ulkeler.Columns.Add("UlkeAd", typeof(string));
+            ulkeler.Columns.Add("Sehir", typeof(string));
+            ulkeler.Rows.Add(1, "Türkiye", "İzmir");
+            ulkeler.Rows.Add(2, "Türkiye", "Muğla");
+            ulkeler.Rows.Add(3, "Fransa", "Paris");
+            ulkeler.Rows.Add(4, "İngiltere", "Londra");
+            Cmb1.DataSource = ulkeler;
+            Cmb1.DataBind();
+
 
 
             WebChartControl1.Series["Aylar"].Points.AddPoint("Nisan", 20);

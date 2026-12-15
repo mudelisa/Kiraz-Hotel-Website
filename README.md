@@ -1,54 +1,50 @@
-# Otel Rezervasyon Sistemi (Otel Kiraz)
+# Kiraz Otel
 
-Bu depo, Murat Yücedağ'ın **Otel Rezervasyon Sistemi** kursundaki projenin ekran görüntülerini içerir. Projeyi Haziran 2024'te okuldaki Proje-2 dersi için Otel Kiraz adıyla uyarladım.
+ASP.NET Web Forms ve DevExpress bileşenleriyle hazırlanmış, tek sayfalık otel tanıtım sitesi.
 
-Projenin aslı ve kodu kursa aittir, bu yüzden kaynak kod burada yer almaz. Kurs tanıtımı: [YouTube](https://www.youtube.com/watch?v=9LJpavsw_R4)
+Okuldaki ilk projem. Arşiv amacıyla burada duruyor.
 
-## Nasıl çalışıyor?
+## Ekran görüntüleri
 
-Sistem, aynı SQL Server veritabanını kullanan iki uygulamadan oluşur:
+![Menü](ekran/menu.png)
 
-- **Web sitesi:** Misafir kayıt olur, giriş yapar ve rezervasyon oluşturur.
-- **Personel uygulaması:** Siteden gelen kayıt ve ön rezervasyonlar burada görünür. Misafir, oda, ürün ve kasa takibi de buradan yapılır.
+### Galeri ve müşteri yorumları
 
-## Web sitesi
+![Galeri](ekran/galeri.png)
 
-### Ana sayfa
+### Servisler
 
-![Ana sayfa](ekran/anasayfa.png)
+![Servisler](ekran/servisler.png)
 
-### Kayıt
+### İletişim
 
-![Kayıt formu](ekran/kayit.png)
+![İletişim](ekran/iletisim.png)
 
-### Misafir paneli
+> Görüntüler sayfanın HTML bölümlerinden alınmıştır. DevExpress ile yapılan rezervasyon alanı ve grafikler görüntülerde yer almaz.
 
-![Profil sayfası](ekran/profil.png)
+## Sayfadaki bölümler
 
-### Rezervasyon
-
-![Rezervasyon formu](ekran/rezervasyon.png)
-
-## Personel uygulaması
-
-### Ana ekran
-
-![Ana ekran](ekran/personel-ana-ekran.png)
-
-### Siteden gelen ön rezervasyonlar
-
-![Ön rezervasyonlar](ekran/on-rezervasyonlar.png)
-
-### Oda doluluk grafiği
-
-![Oda doluluk grafiği](ekran/oda-doluluk.png)
-
-## Veritabanı
-
-![Veritabanı şeması](ekran/veritabani.png)
+- **Rezervasyon alanı:** lokasyon, kişi sayısı, giriş ve çıkış tarihi seçimi (yalnızca arayüz; oda arama işlevi henüz yok)
+- **Hakkımızda:** otel tanıtımı, misyon ve vizyon
+- **Servisler:** sunulan hizmetler
+- **Grafikler:** aylara, ülkelere ve odalara göre üç grafik (örnek verilerle)
+- **Galeri:** otel görselleri ve müşteri yorumları
+- **İletişim:** iletişim bilgileri ve form (yalnızca arayüz)
 
 ## Kullanılan teknolojiler
 
-C#, ASP.NET MVC, Windows Forms, DevExpress, Entity Framework, SQL Server
+- C#, ASP.NET Web Forms (.NET Framework 4.7.2)
+- DevExpress ASP.NET 23.2.6 (ComboBox, DateEdit, SpinEdit, WebChartControl)
+- Bootstrap 3.4.1, jQuery 3.7.1
 
-> Ekran görüntülerindeki telefon, e-posta ve şifre alanları kapatılmıştır.
+## Kurulum
+
+Gerekenler: Visual Studio 2022 (ASP.NET ve web geliştirme iş yükü) ve DevExpress 23.2.6. DevExpress ticari bir üründür; DLL dosyaları bu depoda yer almaz. SQL Server gerekmez, lokasyon listesi kod içindeki örnek verilerle dolar.
+
+1. Depoyu klonlayın ve `KirazOtelSitem.sln` dosyasını açın.
+2. `KirazOtel.aspx` sayfasına sağ tıklayıp **Set As Start Page** seçin.
+3. **Ctrl+F5** ile çalıştırın.
+
+## Teşekkür
+
+- Sayfa teması: [W3Schools](https://www.w3schools.com) Bootstrap teması

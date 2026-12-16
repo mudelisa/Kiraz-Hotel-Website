@@ -2,7 +2,7 @@
 
 ASP.NET Web Forms ve DevExpress bileşenleriyle hazırlanmış, tek sayfalık otel tanıtım sitesi.
 
-Okuldaki ilk projem. Arşiv amacıyla burada duruyor.
+Okuldaki ilk projem (2022). Arşiv amacıyla burada duruyor.
 
 ## Ekran görüntüleri
 

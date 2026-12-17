@@ -1,50 +1,50 @@
-# Kiraz Otel
+# Kiraz Hotel Website
 
-ASP.NET Web Forms ve DevExpress bileşenleriyle hazırlanmış, tek sayfalık otel tanıtım sitesi.
+A single-page hotel website built with ASP.NET Web Forms and DevExpress components. The site is in Turkish.
 
-Okuldaki ilk projem (2022). Arşiv amacıyla burada duruyor.
+My first school project (2022), kept here as an archive.
 
-## Ekran görüntüleri
+## Screenshots
 
-![Menü](ekran/menu.png)
+![Menu](ekran/menu.png)
 
-### Galeri ve müşteri yorumları
+### Gallery and guest reviews
 
-![Galeri](ekran/galeri.png)
+![Gallery](ekran/galeri.png)
 
-### Servisler
+### Services
 
-![Servisler](ekran/servisler.png)
+![Services](ekran/servisler.png)
 
-### İletişim
+### Contact
 
-![İletişim](ekran/iletisim.png)
+![Contact](ekran/iletisim.png)
 
-> Görüntüler sayfanın HTML bölümlerinden alınmıştır. DevExpress ile yapılan rezervasyon alanı ve grafikler görüntülerde yer almaz.
+> The screenshots show the HTML sections of the page. The reservation area and charts built with DevExpress are not shown.
 
-## Sayfadaki bölümler
+## Page sections
 
-- **Rezervasyon alanı:** lokasyon, kişi sayısı, giriş ve çıkış tarihi seçimi (yalnızca arayüz; oda arama işlevi henüz yok)
-- **Hakkımızda:** otel tanıtımı, misyon ve vizyon
-- **Servisler:** sunulan hizmetler
-- **Grafikler:** aylara, ülkelere ve odalara göre üç grafik (örnek verilerle)
-- **Galeri:** otel görselleri ve müşteri yorumları
-- **İletişim:** iletişim bilgileri ve form (yalnızca arayüz)
+- **Reservation area:** location, number of guests, check-in and check-out dates (interface only)
+- **About us:** hotel introduction, mission and vision
+- **Services:** services offered
+- **Charts:** three charts by month, country and room (with sample data)
+- **Gallery:** hotel photos and guest reviews
+- **Contact:** contact details and a form (interface only)
 
-## Kullanılan teknolojiler
+## Technologies
 
 - C#, ASP.NET Web Forms (.NET Framework 4.7.2)
 - DevExpress ASP.NET 23.2.6 (ComboBox, DateEdit, SpinEdit, WebChartControl)
 - Bootstrap 3.4.1, jQuery 3.7.1
 
-## Kurulum
+## Setup
 
-Gerekenler: Visual Studio 2022 (ASP.NET ve web geliştirme iş yükü) ve DevExpress 23.2.6. DevExpress ticari bir üründür; DLL dosyaları bu depoda yer almaz. SQL Server gerekmez, lokasyon listesi kod içindeki örnek verilerle dolar.
+You need Visual Studio 2022 (with the ASP.NET and web development workload) and DevExpress 23.2.6. DevExpress is a commercial product, so its DLL files are not included in this repository. SQL Server is not required; the location list uses sample data in the code.
 
-1. Depoyu klonlayın ve `KirazOtelSitem.sln` dosyasını açın.
-2. `KirazOtel.aspx` sayfasına sağ tıklayıp **Set As Start Page** seçin.
-3. **Ctrl+F5** ile çalıştırın.
+1. Clone the repository and open `KirazOtelSitem.sln`.
+2. Right-click `KirazOtel.aspx` and choose **Set As Start Page**.
+3. Run it with **Ctrl+F5**.
 
-## Teşekkür
+## Credits
 
-- Sayfa teması: [W3Schools](https://www.w3schools.com) Bootstrap teması
+- Page theme: [W3Schools](https://www.w3schools.com) Bootstrap theme
